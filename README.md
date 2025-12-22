@@ -42,7 +42,7 @@ docker run -d --name mailhog -p 1025:1025 -p 8025:8025 mailhog/mailhog
 1. Код использует Spring Mail для отправки email через SMTP протокол
 2. В конфигурации (`application.yml`) указаны параметры SMTP сервера
 3. Для работы нужен реальный или тестовый SMTP сервер (например MailHog - запускается через Docker).
-
+   
 
 
 Как проверить работу email:
@@ -59,16 +59,27 @@ mail:
     username: ""
     password: ""
 
-3)Открыть http://localhost:8025 для просмотра писем
+3)Открыть http://localhost:8025 для просмотра писем.
+
+
 
 
 Используемые технологии в данном задании:
+
 -Java 17
+
 -Docker
+
 -Spring Boot 3.1.5
+
 -PostgreSQL
+
 -Apache Kafka
+
 -Spring Kafka
+
 -Spring Mail (SMTP)
+
 -Spring Data JPA
+
 -Maven
