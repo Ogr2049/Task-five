@@ -7,7 +7,7 @@
 
 Оптимально: запуск с Docker:
 
-1) Запуск инфраструктуры:
+1) Запуск инфраструктуры
 
 // Запуск PostgreSQL
 docker run -d --name postgres -p 5432:5432 -e POSTGRES_PASSWORD=password postgres:15
@@ -37,10 +37,12 @@ docker run -d --name mailhog -p 1025:1025 -p 8025:8025 mailhog/mailhog
 Для просмотра отправленных писем: http://localhost:8025
 
 
+
 Вкратце как работает проект:
 1. Код использует Spring Mail для отправки email через SMTP протокол
 2. В конфигурации (`application.yml`) указаны параметры SMTP сервера
 3. Для работы нужен реальный или тестовый SMTP сервер (например MailHog - запускается через Docker).
+
 
 
 Как проверить работу email:
